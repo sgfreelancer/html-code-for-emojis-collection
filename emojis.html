@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emoji Collection</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #f59e0b, #ef4444);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .category {
+            margin-bottom: 30px;
+        }
+
+        .category h2 {
+            margin-bottom: 15px;
+            color: #111827;
+        }
+
+        .emoji-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+            gap: 15px;
+        }
+
+        .emoji-card {
+            background: white;
+            border-radius: 10px;
+            text-align: center;
+            padding: 15px 10px;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .emoji-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+        }
+
+        .emoji {
+            font-size: 2rem;
+        }
+
+        .emoji-name {
+            font-size: 0.75rem;
+            margin-top: 6px;
+            color: #6b7280;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 0.85rem;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Emoji Collection</h1>
+    <p>Click an emoji to copy it 📋</p>
+</header>
+
+<div class="container">
+
+    <!-- Smileys -->
+    <div class="category">
+        <h2>😀 Smileys</h2>
+        <div class="emoji-grid">
+            <div class="emoji-card" onclick="copyEmoji('😀')">
+                <div class="emoji">😀</div>
+                <div class="emoji-name">Grinning</div>
+            </div>
+            <div class="emoji-card" onclick="copyEmoji('😂')">
+                <div class="emoji">😂</div>
+                <div class="emoji-name">Laugh</div>
+            </div>
+            <div class="emoji-card" onclick="copyEmoji('😍')">
+                <div class="emoji">😍</div>
+                <div class="emoji-name">Love</div>
+            </div>
+            <div class="emoji-card" onclick="copyEmoji('😎')">
+                <div class="emoji">😎</div>
+                <div class="emoji-name">Cool</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Animals -->
+    <div class="category">
+        <h2>🐶 Animals</h2>
+        <div class="emoji-grid">
+            <div class="emoji-card" onclick="copyEmoji('🐶')">
+                <div class="emoji">🐶</div>
+                <div class="emoji-name">Dog</div>
+            </div>
+            <div class="emoji-card" onclick="copyEmoji('🐱')">
+                <div class="emoji">🐱</div>
+                <div class="emoji-name">Cat</div>
+            </div>
+            <div class="emoji-card" onclick="copyEmoji('🐼')">
+                <div class="emoji">🐼</div>
+                <div class="emoji-name">Panda</div>
+            </div>
+            <div class="emoji-card" onclick="copyEmoji('🦁')">
+                <div class="emoji">🦁</div>
+                <div class="emoji-name">Lion</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Food -->
+    <div class="category">
+        <h2>🍕 Food</h2>
+        <div class="emoji-grid">
+            <div class="emoji-card" onclick="copyEmoji('🍕')">
+                <div class="emoji">🍕</div>
+                <div class="emoji-name">Pizza</div>
+            </div>
+            <div class="emoji-card" onclick="copyEmoji('🍔')">
+                <div class="emoji">🍔</div>
+                <div class="emoji-name">Burger</div>
+            </div>
+            <div class="emoji-card" onclick="copyEmoji('🍩')">
+                <div class="emoji">🍩</div>
+                <div class="emoji-name">Donut</div>
+            </div>
+            <div class="emoji-card" onclick="copyEmoji('🍎')">
+                <div class="emoji">🍎</div>
+                <div class="emoji-name">Apple</div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Emoji Collection
+</footer>
+
+<script>
+    function copyEmoji(emoji) {
+        navigator.clipboard.writeText(emoji);
+        alert("Copied: " + emoji);
+    }
+</script>
+
+</body>
+</html>
